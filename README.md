@@ -4,8 +4,8 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Every monocratic decision (decisão monocrática terminativa) of the STJ's the Presidency and Vice-Presidency (such as their rulings on inadmissible appeals) and ministers whose chamber is not known, published in the Diário da Justiça in
 2021-2023, that the STJ's open-data portal publishes with its full text, as a git history: one file per decision, one commit
-per decision. 274,886 decisions from 2021-01-04 to 2023-01-31, as the portal held them on 2026-11-07; -12 dated the
-day decided (the closing "Brasília, 1º de outubro de 2026"), 274,898 the day published, where the text gives no date.
+per decision. 292,865 decisions from 2021-01-04 to 2023-02-28, as the portal held them on 2026-11-07; -97 dated the
+day decided (the closing "Brasília, 1º de outubro de 2026"), 292,962 the day published, where the text gives no date.
 The acórdãos (the chambers' judgments) are in lexifina/brazil-stj-<section>-caselaw.
 
 ## Questions as git commands
@@ -13,7 +13,7 @@ The acórdãos (the chambers' judgments) are in lexifina/brazil-stj-<section>-ca
 | Question | Command |
 |---|---|
 | A decision | `cat decisions/<year>/<month>/<day>/<Class>-<number>-<document>.md` (decisions published January to March 2021: `decisions/2021/<class>/...`) |
-| By process | `grep -P '^AREsp 2.123.456\t' decision-index.tsv` · `git log --grep='^Docket: AREsp 2.123.456$' --stat` |
+| By process | `grep -hP '^AREsp 2.123.456\t' decision-index-*.tsv` · `git log --grep='^Docket: AREsp 2.123.456$' --stat` |
 | Decisions in a window | `git log --since=2024-03-01 --until=2024-03-31 --format='%ad %an' --date=short` |
 | Decisions applying art. 1.022 of the CPC | `cat judgments/brazil/national/acts/codigo-de-processo-civil/art-1022.jsonl` |
 | Who wrote a line? | `git blame decisions/...` |
@@ -26,9 +26,10 @@ Presidency's and ministers' whose chamber is not known are filed with the Corte 
 laws: every commit is `Kind: court`.
 
 ## The judgment overlay
-As in the acórdão repos: citations in the text ("art. 1.022 do CPC", "art. 5º, LV, da CF", "art. 33 da Lei n.
+Filed by year, as is the decision index (`judgments/<law>/<article>.<year>.jsonl`, `decision-index-<year>.tsv`), so
+that no file outgrows GitHub's 100 MB. As in the acórdão repos: citations in the text ("art. 1.022 do CPC", "art. 5º, LV, da CF", "art. 33 da Lei n.
 11.343/2006"), kept where they land on an article file brazil-law holds, each row pinned to the article's version on the
-day decided. 1,394,815 are linked.
+day decided. 1,485,150 are linked.
 
 ## Source and licence
 From the STJ's open-data portal, dataset "Íntegras de Decisões Terminativas e Acórdãos do Diário da Justiça", under the
