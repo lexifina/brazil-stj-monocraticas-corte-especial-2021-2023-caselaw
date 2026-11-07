@@ -6,7 +6,7 @@
   "language": "pt",
   "kind": "judgments",
   "history": "in-force",
-  "coverage": "67133 monocratic decisions of the STJ (the Presidency and Vice-Presidency (such as their rulings on inadmissible appeals) and ministers whose chamber is not known) published in the Diário da Justiça from 2021-01-04 to 2021-05-31, with their full text, one file and one commit each, dated the day decided (67132 by the day published, where the text gives no date); 341419 citations of law linked to brazil-law.",
+  "coverage": "83056 monocratic decisions of the STJ (the Presidency and Vice-Presidency (such as their rulings on inadmissible appeals) and ministers whose chamber is not known) published in the Diário da Justiça from 2021-01-04 to 2021-06-30, with their full text, one file and one commit each, dated the day decided (83055 by the day published, where the text gives no date); 425007 citations of law linked to brazil-law.",
   "history_from": "2021-01-04",
   "record_to": "2026-11-07",
   "checked_on": "2026-11-07",
